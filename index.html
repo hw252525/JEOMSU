@@ -905,6 +905,9 @@
             resultStack.hidden = true;
             emptyState.hidden = false;
             headerPassingBadge.hidden = true;
+            shortfallRowEl.hidden = true;
+            shortfallTextEl.textContent = '';
+            shortfallMathEl.textContent = '';
             return;
           }
 
@@ -953,6 +956,8 @@
               formatScore(passingScore) + ' - ' + formatScore(totalScore) + ' = ' + formatScore(shortfall);
           } else {
             shortfallRowEl.hidden = true;
+            shortfallTextEl.textContent = '';
+            shortfallMathEl.textContent = '';
           }
 
           scaleThresholdsEl.textContent =
@@ -968,6 +973,9 @@
           resultStack.hidden = true;
           emptyState.hidden = false;
           headerPassingBadge.hidden = true;
+          shortfallRowEl.hidden = true;
+          shortfallTextEl.textContent = '';
+          shortfallMathEl.textContent = '';
           baseInput.focus();
         });
       })();
